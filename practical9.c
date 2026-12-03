@@ -1,3 +1,7 @@
+/*Write a program to evaluate each of the
+following equations.
+(i) V = u + at. (ii) S = ut+1/2at2 (iii)
+T=2*a+√b+9c (iv) H=√b2+p2*/
 #include <stdio.h>
 #include <math.h>
 
