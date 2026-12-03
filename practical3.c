@@ -1,7 +1,7 @@
-/*Install C compiler (GCC/Code:Blocks), set up
-IDE, compile and run the first “Hello, World!”
-program. Understand program structure,
-preprocessors, and compilation flow.
+/*Write a program using macros and
+preprocessor directives. Use #define to create
+constants and include stdio.h. Demonstrate
+the effect of comments in your code.
     */
 #include <stdio.h>
 #define PI 3.14
