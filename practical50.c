@@ -1,0 +1,32 @@
+/*
+Write a program to swap the value of two variables.
+
+Input
+
+Each test case will have 2 elements in two different lines between 0 - 9999.
+Output
+
+For each input case, swap the input values of the variables. 
+Sample Input
+
+10
+20
+Sample Output
+
+20
+10
+*/
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{
+    int a, b, temp;
+    scanf("%d %d",&a, &b);
+    temp = a;
+    a = b;
+    b = temp;
+    printf("%d\n",a);
+printf("%d\n",b);
+    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+    return 0;
+}
